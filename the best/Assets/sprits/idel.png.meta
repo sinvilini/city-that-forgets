@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: f21c8d01248c75540af4172ab46a2270
+guid: 513eb039e833cdc44afa70cb383bb765
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -105,7 +105,7 @@ TextureImporter:
         width: 15
         height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -126,7 +126,7 @@ TextureImporter:
         width: 17
         height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -134,27 +134,6 @@ TextureImporter:
       bones: []
       spriteID: 0297c7d40a6d02f4a8082f27c599ebff
       internalID: -947728546
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spritepaint (1)_2
-      rect:
-        serializedVersion: 2
-        x: 39
-        y: 28
-        width: 23
-        height: 4
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b933fd1542bf9b1459eafc4cd48cb581
-      internalID: -762454673
       vertices: []
       indices: 
       edges: []
